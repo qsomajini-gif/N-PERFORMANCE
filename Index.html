@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#06152c">
+<meta name="theme-color" content="#080d1c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="ATHLÉON">
+<meta name="apple-mobile-web-app-title" content="N PERFORMANCE">
 <link rel="manifest" href="manifest.webmanifest">
-<title>ATHLÉON — Coach sportif</title>
+<title>N PERFORMANCE — Training OS</title>
 <style>
 :root{--bg:#061226;--glass:rgba(16,43,78,.48);--glass2:rgba(20,65,112,.34);--line:rgba(126,197,255,.25);--blue:#29baff;--cyan:#64e6ff;--violet:#9657ff;--text:#f4f8ff;--muted:#a9bdd8;--green:#38e6ae;--shadow:0 12px 38px rgba(0,0,0,.28)}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#153c73 0,transparent 38%),radial-gradient(ellipse at 95% 35%,#25135b 0,transparent 34%),linear-gradient(145deg,#030b18,#071a34 55%,#080e27);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;padding-bottom:95px}
@@ -36,22 +36,77 @@ label{display:block;color:#b9d2ed;font-size:12px;margin:10px 0 5px}input,select,
 .exercise-guide{margin-top:10px;padding:10px;border-radius:14px;background:rgba(3,17,36,.48);border:1px solid rgba(126,197,255,.16)}.guide-btn{border:1px solid rgba(100,230,255,.35);background:rgba(24,111,160,.18);color:#9feaff;border-radius:12px;padding:8px 11px;font-size:12px;font-weight:700}.visual-placeholder{height:150px;border-radius:16px;border:1px dashed rgba(100,230,255,.42);background:radial-gradient(circle at 50% 35%,rgba(41,186,255,.20),transparent 55%),linear-gradient(135deg,rgba(17,58,100,.7),rgba(8,21,43,.9));display:flex;align-items:center;justify-content:center;text-align:center;color:#b9eaff;font-size:12px;letter-spacing:.5px;padding:15px}.guide-modal{position:fixed;inset:0;background:rgba(0,5,15,.82);backdrop-filter:blur(12px);z-index:30;display:none;align-items:flex-end;justify-content:center;padding:12px}.guide-modal.open{display:flex}.guide-sheet{width:min(760px,100%);max-height:88vh;overflow:auto;padding:18px;border-radius:24px 24px 18px 18px;background:linear-gradient(145deg,#102d50,#07162d);border:1px solid var(--line);box-shadow:0 20px 70px #0009}.guide-sheet h2{margin:8px 0}.guide-sheet ul{padding-left:19px;color:#d4e7fb;font-size:13px;line-height:1.55}.guide-sheet p{font-size:13px;line-height:1.55;color:#d4e7fb}.guide-sheet .close{float:right}.notice{border-left:3px solid var(--cyan);padding:10px 12px;background:rgba(27,113,166,.15);border-radius:0 12px 12px 0;font-size:12px;color:#c8e5ff;line-height:1.45}
 footer.note{text-align:center;color:#7f9cbd;font-size:10px;margin:20px 0}
 @media(min-width:600px){main{padding:20px}.hero{padding:28px}.grid{gap:14px}}
+
+/* N PERFORMANCE — Liquid Glass visual layer */
+:root{--bg:#080d1c;--glass:rgba(24,34,58,.52);--glass2:rgba(30,48,79,.38);--line:rgba(196,218,255,.19);--blue:#69a7ff;--cyan:#80f0ff;--violet:#a78bfa;--text:#f7f8ff;--muted:#aab5cc;--green:#70f0c0;--shadow:0 18px 55px rgba(0,0,0,.34)}
+body{background:radial-gradient(ellipse at 8% -5%,rgba(67,113,220,.34),transparent 42%),radial-gradient(ellipse at 100% 22%,rgba(137,82,255,.20),transparent 36%),linear-gradient(155deg,#070b16 0%,#10172a 52%,#090d1a 100%);letter-spacing:.005em}
+body:before{opacity:.7;background:linear-gradient(120deg,transparent 18%,rgba(255,255,255,.045) 38%,transparent 52%),radial-gradient(ellipse at 80% 80%,rgba(113,139,255,.11),transparent 42%)}
+header{background:rgba(10,15,29,.66);border-bottom:1px solid rgba(218,230,255,.12);box-shadow:0 8px 35px rgba(0,0,0,.14)}
+.brand{font-size:18px;letter-spacing:2.4px}.brand span{color:#b9c8ff}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025) 48%,rgba(87,116,181,.075)),rgba(17,25,45,.54);border:1px solid rgba(220,231,255,.17);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 18px 48px rgba(0,0,0,.25);backdrop-filter:blur(28px) saturate(155%);-webkit-backdrop-filter:blur(28px) saturate(155%)}
+.hero{background:radial-gradient(circle at 88% 18%,rgba(142,160,255,.27),transparent 35%),linear-gradient(125deg,rgba(58,91,163,.48),rgba(37,35,86,.43)),rgba(15,23,43,.56);border-color:rgba(206,220,255,.25)}
+.hero:after{border-color:rgba(190,211,255,.5);box-shadow:0 0 55px rgba(111,154,255,.34),inset 0 0 35px rgba(150,175,255,.18)}
+.hero .eyebrow,.tag{color:#c4d2ff}
+.btn{background:linear-gradient(110deg,#7c72ef,#557eea 58%,#56c6e8);box-shadow:0 8px 26px rgba(89,116,231,.30)}
+.btn.secondary,.btn.ghost{background:rgba(255,255,255,.055);border-color:rgba(220,231,255,.2)}
+.pill{border-color:rgba(211,224,255,.2);background:rgba(174,192,255,.09);color:#dce5ff}
+nav{background:rgba(9,14,27,.84);border-top-color:rgba(220,231,255,.15);backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%)}
+nav button.active{color:#c4d2ff;text-shadow:0 0 16px rgba(139,163,255,.8)}
+.tabs button{background:rgba(255,255,255,.055);border-color:rgba(220,231,255,.17)}
+.tabs button.active{background:linear-gradient(110deg,#7068dc,#477fd8);border-color:rgba(255,255,255,.22)}
+input[type=text],input[type=number],select,textarea,.exercise input{background:rgba(5,10,22,.48);border-color:rgba(220,231,255,.18)}
+.notice{border-left-color:#9baaff;background:rgba(128,145,255,.09);color:#dce4ff}
+
+
+/* HOME V2 — refined N PERFORMANCE dashboard */
+.home-v2{padding-bottom:12px}.home-topline{display:flex;justify-content:space-between;align-items:center;padding:8px 2px 16px}.home-date{font-size:11px;letter-spacing:1.4px;color:#eef2ff;font-weight:800;margin-top:5px}.avatar-orb{width:38px;height:38px;border-radius:14px;display:grid;place-items:center;font-weight:900;color:#e9edff;background:linear-gradient(145deg,rgba(180,195,255,.28),rgba(89,111,185,.12));border:1px solid rgba(220,230,255,.28);box-shadow:inset 0 1px rgba(255,255,255,.25)}
+.hero-v2{padding:23px 20px 17px;border-radius:27px;min-height:270px;display:flex;flex-direction:column;align-items:flex-start}.hero-v2 .hero-glow{position:absolute;width:230px;height:230px;right:-95px;top:4px;border-radius:50%;background:radial-gradient(circle,rgba(139,158,255,.25),rgba(109,127,225,.06) 48%,transparent 70%);pointer-events:none}.hero-v2 .eyebrow{font-size:9px;letter-spacing:2px;color:#cbd5ff}.hero-v2 h1{font-size:34px;line-height:1.04;letter-spacing:-1.4px;margin:17px 0 9px;max-width:290px}.hero-v2 h1 span{color:#b8c5ff}.hero-v2 p{font-size:12px;line-height:1.55;max-width:270px;margin:0 0 17px;color:#d5dcf2}.hero-v2 .btn{padding:12px 16px;font-size:12px;position:relative;z-index:1}.hero-foot{display:flex;gap:9px;align-items:center;margin-top:18px;padding-top:13px;border-top:1px solid rgba(230,235,255,.14);width:100%;font-size:8px;letter-spacing:1.1px;color:#9faaca}.hero-foot b{color:#e2e7ff;font-size:9px}.home-section-head{display:flex;justify-content:space-between;align-items:end;margin:23px 2px 10px}.home-section-head h2{font-size:19px;margin:4px 0 0;letter-spacing:-.5px}.live-pill,.goal-mark{font-size:8px;letter-spacing:.8px;color:#bdc9ef;border:1px solid rgba(210,220,255,.16);background:rgba(255,255,255,.045);padding:7px 9px;border-radius:30px}.live-pill i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#83e8c5;margin-right:5px;box-shadow:0 0 8px #83e8c5}.home-stats{gap:9px}.stat-v2{padding:13px;border-radius:19px;min-height:133px}.stat-v2 .stat-icon{font-size:17px;margin-bottom:10px}.stat-v2 span{font-size:8px;letter-spacing:1px;color:#b9c4e0}.stat-v2 strong{font-size:27px;margin:5px 0 1px}.stat-v2 .stat-unit{font-size:10px;letter-spacing:0;color:#c1cbe2}.stat-v2 small{font-size:9px;color:#94a1c0}.goal-card{margin-top:0;border-radius:20px;padding:16px}.goal-top{display:flex;justify-content:space-between;align-items:start}.goal-kicker{font-size:8px;letter-spacing:1.4px;color:#aebbea}.goal-card h3{font-size:16px;line-height:1.35;margin:8px 0 17px}.goal-symbol{font-size:23px;color:#c2caff;text-shadow:0 0 18px #899aff}.goal-bottom{border-top:1px solid rgba(225,230,255,.13);padding-top:11px;display:flex;justify-content:space-between;gap:8px;font-size:9px;color:#aab5d1}.goal-bottom b{color:#edf0ff}.week-card{padding:5px 14px;border-radius:20px}.week-row{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:8px;padding:11px 0;border-bottom:1px solid rgba(225,230,255,.09);font-size:11px}.week-row:last-child{border:0}.week-row .day{font-size:8px;letter-spacing:1px;color:#9ba9ca;font-weight:800}.week-row b{font-size:11px}.week-type{font-size:7px;letter-spacing:.9px;color:#9eaccb}.week-type.accent{color:#c4caff}.week-type.rest{color:#8edfc7}.home-note{margin-top:12px;font-size:10px;line-height:1.5}
+@media(max-width:380px){.hero-v2 h1{font-size:30px}.stat-v2{padding:11px}.goal-bottom{font-size:8px}}
+
+
+/* N-PERFORMANCE — identité finale noir / rouge */
+:root{--bg:#080808;--glass:rgba(30,30,32,.66);--glass2:rgba(38,38,40,.48);--line:rgba(255,65,75,.25);--blue:#ff3344;--cyan:#ff5360;--violet:#b51f2c;--text:#f7f7f7;--muted:#b5b5b8;--green:#ff6872;--shadow:0 18px 50px rgba(0,0,0,.48)}
+body{background:radial-gradient(ellipse at 8% -5%,rgba(180,20,35,.28),transparent 42%),radial-gradient(ellipse at 100% 22%,rgba(110,12,25,.20),transparent 36%),linear-gradient(155deg,#050505 0%,#151517 52%,#080808 100%)}
+body:before{opacity:.55;background:linear-gradient(120deg,transparent 18%,rgba(255,255,255,.035) 38%,transparent 52%),radial-gradient(ellipse at 80% 80%,rgba(230,25,45,.10),transparent 42%)}
+header{background:rgba(10,10,11,.82);border-bottom:1px solid rgba(255,65,75,.16)}
+.brand span{color:#ff394b}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 48%,rgba(190,30,45,.07)),rgba(20,20,22,.72);border:1px solid rgba(255,90,100,.19);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 48px rgba(0,0,0,.35);backdrop-filter:blur(28px) saturate(135%);-webkit-backdrop-filter:blur(28px) saturate(135%)}
+.hero{background:radial-gradient(circle at 88% 18%,rgba(255,50,65,.22),transparent 35%),linear-gradient(125deg,rgba(120,15,27,.52),rgba(40,20,23,.48)),rgba(15,15,17,.72);border-color:rgba(255,90,100,.30)}
+.hero:after{border-color:rgba(255,85,95,.5);box-shadow:0 0 55px rgba(255,35,55,.25),inset 0 0 35px rgba(255,50,65,.12)}
+.hero .eyebrow,.tag{color:#ff707b}
+.btn{background:linear-gradient(110deg,#a91222,#ed2639 58%,#ff5360);box-shadow:0 8px 26px rgba(210,20,40,.28)}
+.btn.secondary,.btn.ghost{background:rgba(255,255,255,.045);border-color:rgba(255,90,100,.22)}
+.pill{border-color:rgba(255,90,100,.22);background:rgba(170,25,40,.14);color:#ffd9dc}
+nav{background:rgba(9,9,10,.92);border-top-color:rgba(255,70,85,.20);backdrop-filter:blur(30px) saturate(150%);-webkit-backdrop-filter:blur(30px) saturate(150%)}
+nav button.active{color:#ff5867;text-shadow:0 0 16px rgba(255,45,65,.48)}
+.tabs button{background:rgba(255,255,255,.045);border-color:rgba(255,90,100,.18);color:#eee}
+.tabs button.active{background:linear-gradient(110deg,#9d1726,#e52b3d);border-color:rgba(255,255,255,.18)}
+input[type=text],input[type=number],select,textarea,.exercise input{background:rgba(5,5,6,.62);border-color:rgba(255,90,100,.20)}
+.progress i,.barset i{background:linear-gradient(90deg,#9f1424,#ff3348,#ff7580)}
+.notice{border-left-color:#ff4657;background:rgba(170,20,35,.12);color:#f3dadd}
+.guide-sheet{background:linear-gradient(145deg,#251316,#0d0d0e);border-color:rgba(255,90,100,.24)}
+.guide-btn{border-color:rgba(255,90,100,.32);background:rgba(160,20,35,.15);color:#ff9aa2}
+.visual-placeholder{border-color:rgba(255,90,100,.35);background:radial-gradient(circle at 50% 35%,rgba(255,45,65,.15),transparent 55%),linear-gradient(135deg,rgba(70,20,28,.7),rgba(12,12,13,.95));color:#ffc4c9}
+.user{background:linear-gradient(110deg,rgba(155,20,40,.68),rgba(210,35,55,.48));border-color:rgba(255,120,130,.28)}
+.bot{background:rgba(100,30,38,.20);border-color:rgba(255,90,100,.18)}
+:focus-visible{outline:2px solid #ff5360;outline-offset:3px}
+button{touch-action:manipulation}
+
 </style>
 </head>
 <body>
-<header><div><div class="brand">A<span>THLÉON</span></div><div class="sub">PUSH YOUR LIMITS</div></div><div class="pill">PROTO • V1</div></header>
+<header><div><div class="brand">N <span>PERFORMANCE</span></div><div class="sub">TRAIN SMART · PERFORM BETTER</div></div><div class="pill">N PERFORMANCE · BÊTA VISUELLE</div></header>
 <main>
-<section id="home" class="page active">
- <div class="glass hero"><div class="eyebrow">Ton espace d'entraînement</div><h1>Construis ta progression.</h1><p>4 séances de JJB. 2 séances de kettlebell. Une préparation physique qui respecte ta récupération.</p><button class="btn" onclick="startWorkout('A')">Démarrer séance KB A →</button></div>
- <h2>Ta semaine</h2><div class="grid">
-  <div class="glass stat"><span>JJB / semaine</span><strong>4</strong><span>Technique • sparring • cardio</span></div>
-  <div class="glass stat"><span>Prépa physique</span><strong>2</strong><span>Kettlebell • 25–35 min</span></div>
- </div>
- <div class="glass tile"><div class="row"><div><div class="tag">Objectif actuel</div><h3>Force, explosivité & composition corporelle</h3><div class="small">Cap vers 80 kg, sans sacrifier l'énergie sur le tatami.</div></div><div style="font-size:28px">⚡</div></div></div>
- <h2>Répartition proposée</h2><div class="glass tile">
-  <div class="row"><b>Lundi</b><span class="pill">JJB</span></div><div class="row"><b>Mardi</b><span class="pill">Kettlebell A</span></div><div class="row"><b>Mercredi</b><span class="pill">JJB</span></div><div class="row"><b>Jeudi</b><span class="pill">JJB léger / technique</span></div><div class="row"><b>Vendredi</b><span class="pill">Kettlebell B</span></div><div class="row"><b>Samedi</b><span class="pill">JJB</span></div><div class="row"><b>Dimanche</b><span class="pill">Repos / mobilité</span></div>
- </div>
- <div class="notice">Cette semaine est un point de départ, pas une obligation : déplace les séances selon tes entraînements, ton sommeil et ta fatigue.</div>
+<section id="home" class="page active home-v2">
+ <div class="home-topline"><div><div class="tag">N PERFORMANCE / TRAINING OS</div><div class="home-date">TON ESPACE, TON RYTHME</div></div><div class="avatar-orb">N</div></div>
+ <div class="glass hero hero-v2"><div class="hero-glow"></div><div class="eyebrow">PRÊT À PROGRESSER ?</div><h1>La régularité<br><span>fait la différence.</span></h1><p>Construis ta force. Garde de l'énergie pour le tatami. Fais mieux, séance après séance.</p><button class="btn" onclick="startWorkout('A')">Lancer ma séance <span aria-hidden="true">↗</span></button><div class="hero-foot"><span>PROGRAMME ACTUEL</span><b>FORCE & CONDITIONING</b></div></div>
+ <div class="home-section-head"><div><div class="tag">VUE D'ENSEMBLE</div><h2>Ton entraînement</h2></div><span class="live-pill"><i></i> PERSONNALISABLE</span></div>
+ <div class="grid home-stats"><div class="glass stat stat-v2"><div class="stat-icon">🥋</div><span>JJB / SEMAINE</span><strong>4<span class="stat-unit"> séances</span></strong><small>Technique · sparring</small></div><div class="glass stat stat-v2"><div class="stat-icon">◈</div><span>PRÉPA PHYSIQUE</span><strong>2<span class="stat-unit"> séances</span></strong><small>Kettlebell · 25–35 min</small></div></div>
+ <div class="home-section-head"><div><div class="tag">CAP À TENIR</div><h2>Ton objectif</h2></div><span class="goal-mark">01 / 03</span></div>
+ <div class="glass tile goal-card"><div class="goal-top"><div><div class="goal-kicker">OBJECTIF PRINCIPAL</div><h3>Force, explosivité<br>& composition corporelle</h3></div><div class="goal-symbol">✦</div></div><div class="goal-bottom"><span>Cap indicatif : <b>80 kg</b></span><span>Priorité : <b>performance</b></span></div></div>
+ <div class="home-section-head"><div><div class="tag">ORGANISATION</div><h2>Ta semaine type</h2></div></div>
+ <div class="glass week-card"><div class="week-row"><span class="day">LUN</span><b>JJB</b><span class="week-type">TECHNIQUE</span></div><div class="week-row"><span class="day">MAR</span><b>Kettlebell A</b><span class="week-type accent">FORCE</span></div><div class="week-row"><span class="day">MER</span><b>JJB</b><span class="week-type">TECHNIQUE</span></div><div class="week-row"><span class="day">JEU</span><b>JJB léger</b><span class="week-type">MOBILITÉ</span></div><div class="week-row"><span class="day">VEN</span><b>Kettlebell B</b><span class="week-type accent">DYNAMIQUE</span></div><div class="week-row"><span class="day">SAM</span><b>JJB</b><span class="week-type">SPARRING</span></div><div class="week-row"><span class="day">DIM</span><b>Repos / mobilité</b><span class="week-type rest">RÉCUPÉRATION</span></div></div>
+ <div class="notice home-note">Cette organisation est un point de départ : adapte les séances à ta fatigue, ton sommeil et tes entraînements de JJB. La récupération fait partie du programme.</div>
 </section>
 
 <section id="programs" class="page">
@@ -80,8 +135,8 @@ footer.note{text-align:center;color:#7f9cbd;font-size:10px;margin:20px 0}
 </section>
 
 <section id="coach" class="page">
- <h1>Mon Coach IA</h1><p class="muted">Assistant de suivi — première version locale.</p>
- <div class="chat bot">Salut ! Je suis ton coach ATHLÉON. Je vais t'aider à équilibrer tes 4 séances de JJB et tes 2 séances de kettlebell.</div>
+ <h1>Mon Coach IA</h1><p class="muted">Assistant de suivi — analyse locale de tes séances et de ta récupération.</p>
+ <div class="chat bot">Salut ! Je suis ton assistant d’entraînement N PERFORMANCE. Je vais t'aider à équilibrer tes 4 séances de JJB et tes 2 séances de kettlebell.</div>
  <div id="coachAdvice" class="chat bot"></div>
  <div class="glass tile"><h3>Check récupération</h3><label>Fatigue générale</label><select id="fatigue"><option>Faible</option><option selected>Modérée</option><option>Élevée</option><option>Très élevée</option></select><label>Qualité du sommeil</label><select id="sleep"><option>Bonne</option><option selected>Moyenne</option><option>Mauvaise</option></select><label>État musculaire</label><select id="soreness"><option>RAS</option><option>Courbatures légères</option><option>Courbatures importantes</option><option>Douleur inhabituelle</option></select><button class="btn" style="width:100%;margin-top:12px" onclick="getAdvice()">Analyser ma récupération</button></div>
  <div class="notice">Important : cette V1 donne des conseils simples à partir de tes réponses et de tes séances enregistrées. Le véritable coach IA connecté à ton historique sera développé dans une prochaine étape.</div>
@@ -90,9 +145,9 @@ footer.note{text-align:center;color:#7f9cbd;font-size:10px;margin:20px 0}
 <section id="profile" class="page">
  <h1>Mon profil</h1><p class="muted">Ton profil de départ est modifiable à tout moment.</p>
  <div class="glass tile"><div class="fieldgrid"><div><label>Âge</label><input id="age" type="number" value="28"></div><div><label>Taille (cm)</label><input id="height" type="number" value="174"></div><div><label>Poids actuel (kg)</label><input id="weight" type="number" value="85" step=".1"></div><div><label>Objectif (kg)</label><input id="goal" type="number" value="80" step=".1"></div></div><label>Sport principal</label><input value="Jiu-jitsu brésilien" disabled><label>Fréquence JJB / semaine</label><input id="bjjFreq" type="number" value="4" min="0" max="14"><label>Matériel</label><input value="2 kettlebells de 16 kg • barre de traction" disabled><button class="btn" style="width:100%;margin-top:14px" onclick="saveProfile()">Enregistrer mon profil</button></div>
- <h2>Réglages & données</h2><div class="glass tile"><p class="small">Tes informations sont stockées sur cet appareil dans le navigateur. Pense à exporter une sauvegarde de temps en temps.</p><button class="btn ghost" onclick="resetData()">Réinitialiser les données du prototype</button></div>
+ <h2>Réglages & données</h2><div class="glass tile"><p class="small">Tes informations sont stockées sur cet appareil dans le navigateur. Pense à exporter une sauvegarde de temps en temps.</p><button class="btn ghost" onclick="resetData()">Réinitialiser mes données N-PERFORMANCE</button></div>
 </section>
-<footer class="note">ATHLÉON • Prototype personnel V1 • Données conservées localement sur cet appareil</footer>
+<footer class="note">N PERFORMANCE • TRAINING OS • Données conservées localement sur cet appareil</footer>
 <div id="guideModal" class="guide-modal" onclick="if(event.target===this)closeGuide()"><div class="guide-sheet"><button class="btn secondary close" onclick="closeGuide()">Fermer ✕</button><div class="tag">GUIDE TECHNIQUE</div><div id="guideContent"></div></div></div>
 </main>
 <nav>
@@ -131,9 +186,12 @@ const exerciseGuides={
 };
 function openGuide(name){const g=exerciseGuides[name];if(!g)return;document.getElementById('guideContent').innerHTML=`<h2>${name}</h2><div class="visual-placeholder">VISUEL DE L'EXERCICE<br>Image pédagogique à intégrer lors de la prochaine mise à jour</div><p><b>Muscles sollicités</b><br>${g.muscles}</p><p><b>Position de départ</b><br>${g.setup}</p><p><b>Exécution</b><br>${g.move}</p><p><b>Respiration</b><br>${g.breath}</p><p><b>À éviter</b></p><ul>${g.errors.map(x=>`<li>${x}</li>`).join('')}</ul><div class="notice"><b>Repère technique :</b> ${g.cue}</div>`;document.getElementById('guideModal').classList.add('open');}
 function closeGuide(){document.getElementById('guideModal').classList.remove('open')}
-let data=JSON.parse(localStorage.getItem("athleon_v1")||'{"history":[],"profile":{}}');
+const STORAGE_KEY="nperformance_v1";
+let savedData=localStorage.getItem(STORAGE_KEY);
+if(!savedData){const legacy=localStorage.getItem("athleon_v1");if(legacy){savedData=legacy;localStorage.setItem(STORAGE_KEY,legacy);}}
+let data=JSON.parse(savedData||'{"history":[],"profile":{}}');
 let currentPlan="A",startedAt=0,timerHandle=null,working=[];
-function save(){localStorage.setItem("athleon_v1",JSON.stringify(data))}
+function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(data))}
 function showPage(id,btn){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.getElementById(id).classList.add("active");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="progress")renderProgress();if(id==="programs")showProgram(currentPlan);if(id==="coach")getAdvice(false)}
 function showProgram(key,btn){currentPlan=key;document.querySelectorAll(".tabs button").forEach(b=>b.classList.remove("active"));if(btn)btn.classList.add("active");else document.querySelectorAll(".tabs button")[key==="A"?0:1]?.classList.add("active");let p=plans[key];document.getElementById("programContent").innerHTML=`<div class="glass tile"><div class="tag">${p.duration}</div><h2 style="margin:5px 0">${p.title}</h2><p class="small">${p.desc}</p></div>`+p.items.map((e,i)=>`<div class="glass listitem"><div class="row"><div><b>${i+1}. ${e[0]}</b><div class="small">${e[4]}</div></div><span class="pill">${e[1]} × ${e[2]}</span></div><div class="small" style="margin-top:8px">Charge de départ indicative : ${e[3]} kg</div><button class="guide-btn" style="margin-top:10px" onclick="openGuide('${e[0]}')">Voir le guide technique ↗</button></div>`).join("")+`<button class="btn" style="width:100%;margin-top:8px" onclick="startWorkout('${key}')">Démarrer cette séance →</button>`}
 function startWorkout(key){currentPlan=key;working=plans[key].items.map(e=>({name:e[0],sets:e[1],reps:e[2],weight:e[3],note:e[4],done:false}));document.getElementById("sessionTitle").textContent=plans[key].title;document.getElementById("sessionExercises").innerHTML=working.map((e,i)=>`<div class="glass exercise"><div class="exercise-top"><div><b>${i+1}. ${e.name}</b><div class="small">${e.note}</div><button class="guide-btn" style="margin-top:8px" onclick="openGuide('${e.name}')">Guide technique ↗</button></div><label style="margin:0"><input type="checkbox" id="done${i}" style="width:20px;height:20px"></label></div><div class="row" style="margin-top:12px"><div><div class="small">Séries</div><input id="sets${i}" type="number" value="${e.sets}"></div><div><div class="small">Répétitions / secondes</div><input id="reps${i}" type="number" value="${e.reps}"></div><div><div class="small">Charge kg</div><input id="weight${i}" type="number" value="${e.weight}"></div></div></div>`).join("");startedAt=Date.now();clearInterval(timerHandle);timerHandle=setInterval(()=>{let s=Math.floor((Date.now()-startedAt)/1000);document.getElementById("timer").textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")},1000);showPage("session")}
@@ -141,7 +199,7 @@ function finishWorkout(){let exercises=working.map((e,i)=>({name:e.name,sets:+do
 function renderProgress(){let h=data.history;document.getElementById("totalSessions").textContent=h.length;document.getElementById("kbSessions").textContent=h.filter(x=>x.type.startsWith("Kettlebell")).length;let last7=h.filter(x=>Date.now()-new Date(x.date).getTime()<7*86400000).length;let pct=Math.min(100,Math.round(last7/6*100));document.getElementById("regularity").textContent=pct+"%";document.getElementById("regularityBar").style.width=pct+"%";document.getElementById("history").innerHTML=h.length?h.slice(0,12).map(x=>`<div class="glass listitem"><div class="row"><b>${x.type}</b><span class="small">${new Date(x.date).toLocaleDateString("fr-FR")}</span></div><div class="small">${x.duration} min · ressenti ${x.effort}${x.pain?" · gêne : "+x.pain:""}</div></div>`).join(""):'<p class="small">Pas encore de séance enregistrée. Lance ta première séance pour voir apparaître tes progrès.</p>'}
 function getAdvice(render=true){let f=document.getElementById("fatigue")?.value||"Modérée",s=document.getElementById("sleep")?.value||"Moyenne",m=document.getElementById("soreness")?.value||"RAS";let msg="Récupération correcte : garde une technique propre et évite d'aller à l'échec.";if(f==="Élevée"||f==="Très élevée"||s==="Mauvaise"||m==="Courbatures importantes"||m==="Douleur inhabituelle")msg="Allège aujourd'hui : privilégie repos ou mobilité douce. Si une douleur est inhabituelle ou persiste, ne force pas et fais-la évaluer.";else if(f==="Modérée"||s==="Moyenne"||m==="Courbatures légères")msg="Reste sur une séance modérée, garde 2–3 répétitions en réserve et ajuste la charge selon tes sensations.";let kb=data.history.filter(x=>x.type.startsWith("Kettlebell")).length;document.getElementById("coachAdvice").textContent=`Analyse provisoire : ${msg} Tu as enregistré ${kb} séance(s) de kettlebell. Avec quatre JJB par semaine, la priorité est la qualité et la récupération, pas le volume maximal.`}
 function saveProfile(){data.profile={age:+age.value,height:+height.value,weight:+weight.value,goal:+goal.value,bjjFreq:+bjjFreq.value};save();alert("Profil enregistré !")}
-function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="athleon-sauvegarde.json";a.click();URL.revokeObjectURL(a.href)}
+function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="n-performance-sauvegarde.json";a.click();URL.revokeObjectURL(a.href)}
 function importData(ev){let f=ev.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{data=JSON.parse(r.result);save();renderProgress();alert("Sauvegarde importée.")}catch(e){alert("Fichier invalide.")}};r.readAsText(f)}
 function resetData(){if(confirm("Effacer l'historique et les données de ce prototype ?")){data={history:[],profile:{}};save();renderProgress();alert("Données réinitialisées.")}}
 if(data.profile){for(let k of ["age","height","weight","goal","bjjFreq"])if(data.profile[k])document.getElementById(k).value=data.profile[k]}
